@@ -5,4 +5,7 @@ Create Wireframes and a web application with at least 3 pages: Login: Create 2 b
 ![Login](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/Login.JPG)
 ![MapandWeather](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/MapandWeather.JPG)
 ![Register](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/Register.JPG)
+![Wf1](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/WireFrame1.png)
+![Wf2](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/WireFrame2-1.png)
+![Wf3](https://github.com/shankarpentyala07/CS5551-LabAssignment2/blob/master/WireFrame3-1.png)
 
